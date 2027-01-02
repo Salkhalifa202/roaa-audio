@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "updated": "2027-01-02",
  "sounds": [
   {
@@ -53,6 +53,71 @@
    "file": "adhan_makkah.mp3",
    "bytes": 4696439,
    "sha256": "7164808ee5a680027571f24b0a89026a6f2f850d4e88976d98e946188b9c7d73"
+  },
+  {
+   "id": "madani",
+   "name": "أذان المسجد النبوي",
+   "muezzin": "أذان المسجد النبوي، المدينة المنورة",
+   "country": "السعودية",
+   "durationSeconds": 188,
+   "credit": "تسجيل منشور على prayertime.live — أذان المسجد النبوي، المدينة المنورة",
+   "licence": "لا رخصة صريحة من الناشر — مضمّن بقرار ومسؤولية مالك التطبيق (سيد خليفة)",
+   "sourceUrl": "https://prayertime.live/audio/adhan/031-adhan-al-haram-al-madani-1.mp3",
+   "file": "adhan_madani.mp3",
+   "bytes": 755373,
+   "sha256": "4d0cf11122a93ab29995d667b29bcdc5ad9bb1353c1fe6b0f5aca8d8416e8022"
+  },
+  {
+   "id": "abdulbasit",
+   "name": "أذان عبد الباسط عبد الصمد",
+   "muezzin": "عبد الباسط عبد الصمد",
+   "country": "مصر",
+   "durationSeconds": 238,
+   "credit": "تسجيل منشور على prayertime.live — عبد الباسط عبد الصمد",
+   "licence": "لا رخصة صريحة من الناشر — مضمّن بقرار ومسؤولية مالك التطبيق (سيد خليفة)",
+   "sourceUrl": "https://prayertime.live/audio/adhan/017-abdulbasit-abdusamad-1.mp3",
+   "file": "adhan_abdulbasit.mp3",
+   "bytes": 956301,
+   "sha256": "59a68644c7ef20f75a016050cb0fc377ed45eb836b69b4441ae7fa25156afd82"
+  },
+  {
+   "id": "aqsa",
+   "name": "أذان المسجد الأقصى",
+   "muezzin": "أذان المسجد الأقصى، القدس",
+   "country": "فلسطين",
+   "durationSeconds": 150,
+   "credit": "تسجيل منشور على prayertime.live — أذان المسجد الأقصى، القدس",
+   "licence": "لا رخصة صريحة من الناشر — مضمّن بقرار ومسؤولية مالك التطبيق (سيد خليفة)",
+   "sourceUrl": "https://prayertime.live/audio/adhan/030-adhan-al-aqsa.mp3",
+   "file": "adhan_aqsa.mp3",
+   "bytes": 604269,
+   "sha256": "02035d730f0e67f2cb30c8957d9050af102c9933307a9b538421396576fdd157"
+  },
+  {
+   "id": "nafees",
+   "name": "أذان أحمد النفيس",
+   "muezzin": "أحمد النفيس",
+   "country": "الكويت",
+   "durationSeconds": 206,
+   "credit": "تسجيل منشور على prayertime.live — أحمد النفيس",
+   "licence": "لا رخصة صريحة من الناشر — مضمّن بقرار ومسؤولية مالك التطبيق (سيد خليفة)",
+   "sourceUrl": "https://prayertime.live/audio/adhan/068-ahmad-al-nafees.mp3",
+   "file": "adhan_nafees.mp3",
+   "bytes": 1652236,
+   "sha256": "ad4ccc0177f4b929fd971e11f0ccf715934f96443956a3472f451104310fe96b"
+  },
+  {
+   "id": "haramfajr",
+   "name": "أذان فجر الحرم المكي",
+   "muezzin": "أذان الحرم المكي (فجر)",
+   "country": "السعودية",
+   "durationSeconds": 220,
+   "credit": "تسجيل منشور على prayertime.live — أذان الحرم المكي (فجر)",
+   "licence": "لا رخصة صريحة من الناشر — مضمّن بقرار ومسؤولية مالك التطبيق (سيد خليفة)",
+   "sourceUrl": "https://prayertime.live/audio/adhan/038-adhan-fajr-al-haram-al-maki.mp3",
+   "file": "adhan_haramfajr.mp3",
+   "bytes": 881229,
+   "sha256": "a97ef289e53c48f0d2abf2abc41c4d43268fef5b7a08f7369875e3c75bfe47c4"
   }
  ]
 }
