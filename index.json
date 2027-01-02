@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "2027-01-02",
  "sounds": [
   {
@@ -118,6 +118,58 @@
    "file": "adhan_haramfajr.mp3",
    "bytes": 881229,
    "sha256": "a97ef289e53c48f0d2abf2abc41c4d43268fef5b7a08f7369875e3c75bfe47c4"
+  },
+  {
+   "id": "egypt",
+   "name": "أذان الفجر من القاهرة",
+   "muezzin": "أذان مصر (القاهرة)",
+   "country": "مصر",
+   "durationSeconds": 244,
+   "credit": "تسجيل منشور على prayertime.live — أذان مصر (القاهرة)",
+   "licence": "لا رخصة صريحة من الناشر — مضمّن بقرار ومسؤولية مالك التطبيق (سيد خليفة)",
+   "sourceUrl": "https://prayertime.live/audio/adhan/040-adhan-fajr-cairo-egypt.mp3",
+   "file": "adhan_egypt.mp3",
+   "bytes": 980205,
+   "sha256": "c2220ab2f8778db7e942dbfd92cc692c3fe3a4f193df9a3462182a3ab6fc46c7"
+  },
+  {
+   "id": "afasy",
+   "name": "أذان مشاري راشد العفاسي",
+   "muezzin": "مشاري راشد العفاسي",
+   "country": "الكويت",
+   "durationSeconds": 153,
+   "credit": "تسجيل منشور على prayertime.live — مشاري راشد العفاسي",
+   "licence": "لا رخصة صريحة من الناشر — مضمّن بقرار ومسؤولية مالك التطبيق (سيد خليفة)",
+   "sourceUrl": "https://prayertime.live/audio/adhan/154-mishary-rashid-alafasy.mp3",
+   "file": "adhan_afasy.mp3",
+   "bytes": 616269,
+   "sha256": "3e216722d9f0d26dd9a91699e4f5af728815ad2be00b24aeabad852f980c42f1"
+  },
+  {
+   "id": "dughairi",
+   "name": "أذان حمد الدغيري",
+   "muezzin": "حمد الدغيري",
+   "country": "السعودية",
+   "durationSeconds": 191,
+   "credit": "تسجيل منشور على prayertime.live — حمد الدغيري",
+   "licence": "لا رخصة صريحة من الناشر — مضمّن بقرار ومسؤولية مالك التطبيق (سيد خليفة)",
+   "sourceUrl": "https://prayertime.live/audio/adhan/119-hamad-al-daghriri.mp3",
+   "file": "adhan_dughairi.mp3",
+   "bytes": 1530192,
+   "sha256": "5e95dc62e3374bee600fefe5b54af485f0e0d001bc2e6cc85f000663740141b3"
+  },
+  {
+   "id": "yamani",
+   "name": "أذان وديع حمادي اليماني",
+   "muezzin": "وديع حمادي اليماني",
+   "country": "اليمن",
+   "durationSeconds": 197,
+   "credit": "تسجيل منشور على prayertime.live — وديع حمادي اليماني",
+   "licence": "لا رخصة صريحة من الناشر — مضمّن بقرار ومسؤولية مالك التطبيق (سيد خليفة)",
+   "sourceUrl": "https://prayertime.live/audio/adhan/221-wadi-hamad-al-yamani.mp3",
+   "file": "adhan_yamani.mp3",
+   "bytes": 1582855,
+   "sha256": "0d0e40314eff086682d14bbc6e9f329427253cf0aca8daf5209aaef3a9bd327a"
   }
  ]
 }
